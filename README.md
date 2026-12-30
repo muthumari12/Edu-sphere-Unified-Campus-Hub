@@ -18,13 +18,12 @@ Spring Boot Backend (Java 21+, Spring Security, JPA, Apache POI)
       └───────► Gemini API (Academic Guidance & Explanation)
 ```
 
-## System Credentials (Seed Data)
 
-- **Admin Account**: `admin@edusphere.edu` / `Admin@123`
-- **HOD Account (CSE)**: `hod.cse@edusphere.edu` / `Hod@123`
-- **Staff Account (CSE)**: `staff.cse@edusphere.edu` / `Staff@123`
-- **Active Student (1st Year CSE-A)**: `student1@edusphere.edu` / `Student@123`
-- **Pending Student (Under Review)**: `student.pending@edusphere.edu` / `Student@123`
+## Demo Access
+
+Demo login credentials are not published in this repository.
+For access, configure your own accounts using the application's
+database initialization process.
 
 ## Running the Services
 
